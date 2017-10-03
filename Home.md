@@ -1,8 +1,6 @@
-Welcome to the KAIST International Handbook! 🇰🇷
+# Welcome to the KAIST International Handbook! 🇰🇷
 
-TODO: How to contribute
-
-# Table of Contents
+## Table of Contents
   1. [Basic information](#basic-information)
   2. [Academic](Academic)
   3. [Accommodation](Accommodation)
@@ -15,8 +13,11 @@ TODO: How to contribute
  10. [Transportation](Transportation)
  
 
-# Basic information
+## Basic information
 
 ### TODO
  - addresses
  - link to maps
+
+## Contributing
+Are you an international student, or work at a student office helping international students, and want to **contribute** to the wiki? Head over to [Issues](https://github.com/mfaerevaag/kaist-intl-handbook/issues) and press the ["New issue"](https://github.com/mfaerevaag/kaist-intl-handbook/issues/new) button! Any information is appreciated, even though it's only a suggestion or it's not well written. :heart:
