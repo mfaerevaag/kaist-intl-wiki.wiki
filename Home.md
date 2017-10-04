@@ -20,9 +20,8 @@ challenges of moving to a completely foreign country.
  4. [Finance](Finance)
  5. [Food and drink](Food-and-drink)
  6. [Learning Korean](Learning-Korean)
- 7. [Health and medical](Health-and-medical)
- 8. [Services](Services)
- 9. [Transportation](Transportation)
+ 7. [Services](Services)
+ 8. [Transportation](Transportation)
  
 
 ## Contributing
