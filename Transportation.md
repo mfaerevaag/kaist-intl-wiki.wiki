@@ -6,6 +6,8 @@
  5. Apps
     - Maps.me
     - Google transport
+    - Metroid
+
  6. Bicycle
     - bike shop
     - from students
