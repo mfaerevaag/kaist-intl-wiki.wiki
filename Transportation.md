@@ -23,6 +23,9 @@ You pay for the subway by tapping your Tmoney card when entering and exiting, ju
 ### By taxi
 
 ### By bike
+Bicycles are really the best way to get around Daejeon, especially between March and December.
+
+TODO:
     - bike shop
     - from students
     - register at kaist
