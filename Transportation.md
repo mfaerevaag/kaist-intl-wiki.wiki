@@ -10,7 +10,7 @@ There are many ways to get around, but here are some recommendations.
 ## In Daejeon
 
 ### By bus
-Daejeon has an extensive yet rather confusing bus system. A couple lines run around KAIST. It's best to just use navigation apps to find the right one. Daejeon's road network is a bit strange, so often it is (much) faster to walk or bike than taking the bus or even transferring.
+Daejeon has an extensive yet rather confusing bus system. A couple lines run around KAIST. It's best to just use navigation apps to find the right one. Daejeon's road network is a bit strange, so often it is (much) faster to walk or bike than taking the bus or even transferring. For example, from KAIST to Dunsan it takes around 30 minutes by bus, but only 15 by bike.
 
 You pay by tapping your Tmoney card when entering and exiting.
 
