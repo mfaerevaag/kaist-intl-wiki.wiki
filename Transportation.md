@@ -21,6 +21,7 @@ Daejeon has only one subway line and it's pretty useless for KAIST students. The
 You pay for the subway by tapping your Tmoney card when entering and exiting, just like the buses.
 
 ### By taxi
+Taxis in Korea are relatively affordable (compared to European/US prices). When sharing with 1 or 2 other people, it can sometimes be cheaper than taking a bus for short distances. Taxis are usually easy to find and a fast way to get around, except around evening time when everyone is going home (5-7pm).
 
 ### By bike
 Bicycles are really the best way to get around Daejeon, especially between March and December.
