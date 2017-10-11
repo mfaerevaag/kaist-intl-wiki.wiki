@@ -29,7 +29,7 @@ It's pretty easy to rent a place off-campus, but some Korean will be required. I
 The rent for a one-room apartment off-campus ranges somewhere between KRW 250,000 and 400,000, depending on size and conditions. You usually have to pay some monthly fees on top (maintenance, electricity, water), so make sure you find out the total sum.
 
 ## In which area should I look?
-The best options are: Eoeundong (어은동), right next to the campus. Gundgong (궁동), a bit further west towards Chungnam University. A bit further away but worth a try: Wolpyeong-dong (월평동) and Mannyeon-dong (만녕동).
+The best options are: Eoeundong (어은동), right next to the campus. Gungdong (궁동), a bit further west towards Chungnam University. Even further away, but worth a try: Wolpyeong-dong (월평동) and Mannyeon-dong (만녕동).
 
 ## How can I find a place?
 There are Korean apps which usually have some listings around here, but the easiest way is to just walk around and find houses that have empty rooms. They will have a sign outside saying 원룸 or 임대 and a phone number. Call the number and arrange a visit (usually within the same day).
