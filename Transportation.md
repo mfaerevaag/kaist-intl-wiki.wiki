@@ -1,7 +1,7 @@
 There are many ways to get around, but here are some recommendations.
 
 ## Maps and other websites
-  - Kakao Maps (mobile application)
+  - KakaoMap (mobile application)
   - [Naver Maps](http://map.naver.com) (website)
   - Maps.me
   - Google transport
