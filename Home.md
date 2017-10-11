@@ -22,7 +22,7 @@ challenges of moving to a completely foreign country.
  6. [Learning Korean](Learning-Korean)
  7. [Services](Services)
  8. [Transportation](Transportation)
- 9. [Health insurance](Health insurance)
+ 9. [Health insurance](Health-insurance)
  
 
 ## Contributing
