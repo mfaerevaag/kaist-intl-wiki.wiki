@@ -3,6 +3,15 @@ There are many ways to get around, but here are some recommendations.
 ## In Daejeon
 
 ### By bus
+Daejeon has an extensive yet rather confusing bus system. A couple lines run around KAIST. It's best to just use navigation apps to find the right one. Daejeon's road network is a bit strange, so often it is (much) faster to walk or bike than taking the bus or even transferring.
+
+You pay by tapping your Tmoney card when entering and exiting.
+
+### By subway
+
+Daejeon has only one subway line and it's pretty useless for KAIST students. There's actually a station that has "KAIST" in its name, but it is at least 30 minutes of walking from and to there. Usually, the only time this is useful is when going to Daejeon Station (대전역).
+
+You pay for the subway by tapping your Tmoney card when entering and exiting, just like the buses.
 
 ### By taxi
 
