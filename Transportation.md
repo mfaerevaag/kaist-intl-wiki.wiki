@@ -18,11 +18,11 @@ The easiest and cheapest option is usually the intercity bus. The train (KTX or 
 
 Check the bus mobile apps (시외버스 모바일 and 고속버스 모바일) to find intercity connections. (Requires some minimum Korean.)
 
-- Seoul:
+- to Seoul:
   - Taxi or bus to either Yuseong bus terminal or Government Complex bus terminal (ca. 15 minutes), then Intercity bus to Seoul Central (서울센트럴시티터미널) or Seoul East (동서울) (ca. 2 hours).
   - Bus/subway to Daejeon Station (ca. 1 hour), then KTX to Seoul Station (57 minutes).
-- Busan: 
-- Incheon airport: 
+- to Busan: 
+- to Incheon airport: 
   - Taxi or bus to Government Complex bus terminal (ca. 15 minutes), then Intercity bus to Incheon Airport (ca. 3 hours).
 
 ## Abroad
