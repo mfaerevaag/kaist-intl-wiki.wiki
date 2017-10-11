@@ -1,5 +1,12 @@
 There are many ways to get around, but here are some recommendations.
 
+## Maps and other websites
+  - Kakao Maps (mobile application)
+  - [Naver Maps](http://map.naver.com) (website)
+  - Maps.me
+  - Google transport
+  - Metroid
+
 ## In Daejeon
 
 ### By bus
@@ -36,10 +43,6 @@ Check the bus mobile apps (시외버스 모바일 and 고속버스 모바일) to
 
 ## Abroad
 
-## Maps and other websites
 
-    - Maps.me
-    - Google transport
-    - Metroid
 
 
