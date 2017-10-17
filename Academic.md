@@ -3,6 +3,10 @@ Feel welcome to add tips for your own University (see the
 [Contributing](Home#contributing) section), but please write it in English as it
 might help others.
 
+# KAIST
+
+Old exam sets, i.e. previously held exams for a given course, can be found in the copy room of the library. Be aware, the is only some courses that can be found.
+
 # Technical University of Denmark
 
 ## Dual-degree
