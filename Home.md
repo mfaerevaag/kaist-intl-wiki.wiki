@@ -1,5 +1,5 @@
-The KAIST International Handbook 🇰🇷
-====================================
+The KAIST International Wiki 🇰🇷
+===============================
 
 When arriving at KAIST as an international student or foreigner, you quickly
 realize how much new information there is to take in. Every semester many of the
@@ -28,7 +28,7 @@ challenges of moving to a completely foreign country.
 ## Contributing
 Are you an international student, or work at a student office helping
 international students, and want to **contribute** to the wiki? Head over to
-[Issues](https://github.com/mfaerevaag/kaist-intl-handbook/issues) and press the
-["New issue"](https://github.com/mfaerevaag/kaist-intl-handbook/issues/new)
+[Issues](https://github.com/mfaerevaag/kaist-intl-wiki/issues) and press the
+["New issue"](https://github.com/mfaerevaag/kaist-intl-wiki/issues/new)
 button (you'll need a Github account)! Any information is appreciated, even
 though it's only a suggestion or it's not well written. :heart:
