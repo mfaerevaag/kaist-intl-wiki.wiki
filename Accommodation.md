@@ -34,6 +34,8 @@ The best options are: Eoeundong (어은동), right next to the campus. Gungdong 
 ## How can I find a place?
 There are Korean apps which usually have some listings around here, but the easiest way is to just walk around and find houses that have empty rooms. They will have a sign outside saying 원룸 or 임대 and a phone number. Call the number and arrange a visit (usually within the same day).
 
+You can also try [KAIST ARA](http://ara.kaist.ac.kr/), which is a bulletin board for KAIST student, often used for buying and selling stuff. There usually several posts for apartments usually rented by students, though you will contact the Korean landlord directly, and not the student.
+
 ## How do I rent?
 When you found a good place, make an appointment with the owner to sign the contract. You will have to pay the deposit on the spot and first month's rent the day you move in, either in cash or (pro mode) by transferring from your Korean account, using a smartphone app.
 
