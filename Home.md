@@ -32,3 +32,5 @@ international students, and want to **contribute** to the wiki? Head over to
 ["New issue"](https://github.com/mfaerevaag/kaist-intl-wiki/issues/new)
 button (you'll need a Github account)! Any information is appreciated, even
 though it's only a suggestion or it's not well written. :heart:
+
+**EDIT**: Currently the Wiki is publicly editable by anyone, go right ahead!
