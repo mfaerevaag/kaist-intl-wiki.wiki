@@ -34,19 +34,35 @@ TODO:
     - rent bike
 
 ## In Korea
-The easiest and cheapest option is usually the intercity bus. The train (KTX or SRT) is also very comfortable and fast, but sadly it takes around 1 hour to get to Daejeon Station, so it ends up not being much faster.
+The easiest and cheapest option is usually the intercity bus. The train (KTX or SRT) is also very comfortable and fast, but sadly it takes around 1 hour to get to Daejeon Station, so it ends up not being much faster. There is also Mugungwha trains which are cheaper and slower, but still very comfortable.
 
-Check the bus mobile apps (시외버스 모바일 and 고속버스 모바일) to find intercity connections. (Requires some minimum Korean.)
+Check the bus mobile apps (시외버스 모바일 and 고속버스 모바일) to find intercity connections. (Requires some minimum Korean.**
 
-- to Seoul:
-  - Taxi or bus to either Yuseong bus terminal or Government Complex bus terminal (ca. 15 minutes), then Intercity bus to Seoul Central (서울센트럴시티터미널) or Seoul East (동서울) (ca. 2 hours).
-  - Bus/subway to Daejeon Station (ca. 1 hour), then KTX to Seoul Station (57 minutes).
-- to Busan: 
-- to Incheon airport: 
-  - Taxi or bus to Government Complex bus terminal (ca. 15 minutes), then Intercity bus to Incheon Airport (ca. 3 hours).
+When traveling around the country from Daejeon, there are a few central stations which you will probably use. To avoid redundancy below, here are the most common, and how to get there:
+ - [Government Complex (aka. Daejeonchengsa) bus terminal](https://goo.gl/maps/B8yaWuJzn9F2): Is a short taxi ride (ca. 10 min), alternatively bus or metro.
+ - Yuseong bus terminal (TODO: link maps): Short taxi ride (ca. 10 min), alternatively bus.
+ - [Daejeon Station](https://goo.gl/maps/AxQy41vap7p) (train): Take metro straight from [Wolpyeong](https://goo.gl/maps/QoZJ7R8NWm62) to Daejeon Station, alternatively taxi (ca. 10,000 Won). Takes about an hour to get there.
+
+### To Seoul
+
+**Alternative 1:** Intercity bus from Yuseong or Government Complex bus terminal to [Seoul Central](https://goo.gl/maps/WKbU1yvJZWk) (서울센트럴시티터미널) or [Seoul East](https://goo.gl/maps/JimyGb6exiC2) (동서울) (ca. 2 hours). Beware for rush traffic.
+
+**Alternative 2:** Daejeon Station to Seoul Station with KTX train (57 minutes).
+
+### To Busan
+**Alternative 1:** Daejeon Station to Busan Station with KTX train.
+
+TODO: Bus?
+
+### To Incheon airport
+**Alternative 1:** Government Complex to Incheon Airport with Intercity bus (ca. 3 hours). Should cost 23,000 Won for the luxury bus (only three seats per row).
+
+**Alternative 2:** Daejeon Station to Incheon Airport with KTX.
+
+### Buying tickets
+Bus tickets can be bought on the [TxBux Tmoney website](https://txbuse.t-money.co.kr/). They require Korean card. When paying they ask for a two digit password, which is the two first digits of your card's PIN.
+
+KTX (and SRT/Mugungwha) train tickets can be bought through the KoRail website, [here](http://www.letskorail.com/ebizbf/EbizBfTicketSearch.do). You can pay with international card, but note that they will ask to see your passports when getting the tickets at the station (has also worked with only knowing the passport number).
 
 ## Abroad
-
-
-
-
+TODO
