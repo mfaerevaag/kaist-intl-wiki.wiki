@@ -4,7 +4,7 @@ There are many ways to get around, but here are some recommendations.
 Some useful apps and websites:
   - KakaoMap: Korean app with maps
   - [Naver Maps](http://map.naver.com): Korea's Google Maps (website)
-  - Maps.me [App Store](https://play.google.com/store/apps/details?id=com.mapswithme.maps.pro&hl=en)/[Play Store](https://itunes.apple.com/us/app/maps-me-offline-map-nav/id510623322?mt=8): Offer offline maps and navigation by car and foot.
+  - Maps.me ([App Store](https://play.google.com/store/apps/details?id=com.mapswithme.maps.pro&hl=en)/[Play Store](https://itunes.apple.com/us/app/maps-me-offline-map-nav/id510623322?mt=8)): Offer offline maps and navigation by car and foot.
   - Google Maps: Very useful for public transport. Does not support other navigation.
   - Metroid: TODO
 
@@ -24,7 +24,7 @@ You pay for the subway by tapping your Tmoney card when entering and exiting, ju
 ### By taxi
 Taxis in Korea are relatively affordable (compared to European/US prices). When sharing with 1 or 2 other people, it can sometimes be cheaper than taking a bus for short distances. Taxis are usually easy to find and a fast way to get around, except around evening time when everyone is going home (5-7pm).
 
-Try out the Kakao Taxi app ([Play Store](https://play.google.com/store/apps/details?id=com.kakao.taxi&hl=en)/[App Store](https://itunes.apple.com/us/app/kakao-t/id981110422?mt=8)), which was recently updated to English. Here you can order taxi to your location, automatically pay with your card etc.
+Try out the Kakao Taxi app ([Play Store](https://play.google.com/store/apps/details?id=com.kakao.taxi&hl=en)/[App Store](https://itunes.apple.com/us/app/kakao-t/id981110422?mt=8)), which was recently updated to English. Here you can order taxis to your location, set the destination through maps, automatically pay with your card etc.
 
 ### By bike
 Bicycles are really the best way to get around Daejeon, especially between March and December.
