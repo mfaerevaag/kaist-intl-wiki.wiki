@@ -3,7 +3,7 @@ Washes clothes, shoes, bed sheets etc. If the stuff you are bringing are *really
  * On campus, there is one in the ground floor of building W4-1.
  * Off campus, there one in Eundong, [here](https://goo.gl/maps/jXbyh3P2thH2).
 
-TODO Price
+The one on campus charged 8,500 Won for cleaning a suit and to shirts, so pretty affordable.
 
 # Locksmith
 If you have lost your dorm key and need to duplicate your room mate's or have lost the key for your bike lock?
