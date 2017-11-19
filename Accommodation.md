@@ -9,7 +9,7 @@ If you arrive early, you will not receive your student card before the intro
 day. It is possible, though, to get a temporary card through your department.
 
 
-# The dormitories
+# Dormitories
 TODO: more information
 
 The dormitories are gender segregated, and the opposite sex are not allowed past

@@ -1,10 +1,10 @@
 The [ISSS website](https://io.kaist.ac.kr/menu/io.do?mguid=8ACD2D0A-21E5-E511-940C-2C44FD7DF8B9) has some information on this topic, but here is some more practical info.
 
-## Do I need to signup for Korean National Health Insurance (NHI)?
+### Do I need to signup for Korean National Health Insurance (NHI)?
 
 Most probably not! Most exchange students will have their own private insurance from their home country. You only need to signup for NHI if you are here for longer (at least one year). You can also choose to sign up voluntarily, but the advantages are small.
 
-## How do I signup for NHI?
+### How do I signup for NHI?
 
 1. Bring these documents: ARC, passport (with last entry stamp to Korea)
 2. Go to the Mannyeon branch of NHIC: 대전광역시 서구 만년동 348 ([Map](http://naver.me/F2OkwzfX))

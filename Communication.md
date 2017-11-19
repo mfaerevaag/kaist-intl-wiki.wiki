@@ -25,7 +25,7 @@ You can also (most times) recharge in convenient stores (CU, 7/11 etc.), althoug
 
 You can also transfer money through bank transfer (TODO).
 
-# Post
+# Post office
 There is a post office in building connected to the N11 cafeteria, next to the barber shop.
 
 ## Packages
