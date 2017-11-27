@@ -62,6 +62,11 @@ TODO: Bus?
 
 **Alternative 2:** Daejeon Station to Incheon Airport with KTX.
 
+## To Gimhae airport (Busan)
+KTX to Gupo Station, and then metro to Gimhae Airport. 
+
+TODO: more info?
+
 ## Buying tickets
 Bus tickets can be bought on the [TxBux Tmoney website](https://txbuse.t-money.co.kr/). They require Korean card. When paying they ask for a two digit password, which is the two first digits of your card's PIN.
 
