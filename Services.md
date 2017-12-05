@@ -16,7 +16,7 @@ If you have lost your dorm key and need to duplicate your room mate's or have lo
 There is lock smith [here](https://goo.gl/maps/xG6ZDf9mPop), across the street from the bar, Santa Claus. It costs about 1,000 Won.
 
 # Photographer
-For passport photos there are some picture booths in Gongdong, [here](https://goo.gl/maps/gTC2nZtr4Bw).
+For passport photos there are some picture booths in the first floor of HanBit Mall, and in Gongdong, [here](https://goo.gl/maps/gTC2nZtr4Bw).
 
 For resume photos, like [this one](https://faerevaag.no/~markus/comp.jpg), there is a very nice photographer in the basement in Gongdong [here](https://goo.gl/maps/xhBRhidi1bJ2). It cost 30,000 Won for a bunch of passport size photos and a digital version.
 
