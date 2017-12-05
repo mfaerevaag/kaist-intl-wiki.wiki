@@ -20,11 +20,10 @@ You can get a prepaid sim card from any Olleh (KT) shop. Just bring your passpor
 
 There's a shop in the street of Hanbit Plaza, next to the bakery. The staff there is VERY clueless and rude, but should still get the job done. There's a bigger shop in Gungdong.
 
-This costs 8000 Won for setup, minimum of 5000 Won charging for phone calls and then any data flatrate you want, e.g. 13500 Won for 1 GB. 
+This costs 8000 Won for setup, then monthly charge (prepaid) minimum of 5000 Won for phone calls and any data flatrate you want, e.g. 13500 Won for 1 GB. Renew once a month in person or ask them to set up auto-renewal (자동충전).
 
 ### Other
-If you have a friend who speaks Korean, you can with their help get a postpaid subscription (TODO) which is a lot cheaper.
-
+If you have a friend who speaks Korean, you can with their help get a postpaid subscription (TODO) which can be cheaper.
 
 ## Refilling
 If you got your SIM-card at Hanbit Plaza (above) you can go to them and pay in cash.
@@ -34,7 +33,7 @@ You can also (most times) recharge in convenient stores (CU, 7/11 etc.), althoug
 You can also transfer money through bank transfer (TODO).
 
 # Post office
-There is a post office in building connected to the N11 cafeteria, next to the barber shop.
+There is a post office in the building connected to the N11 cafeteria, next to the barbershop.
 
 ## Packages
 ![package price table](https://raw.githubusercontent.com/mfaerevaag/kaist-intl-wiki/master/assets/post_package_prices.jpg)
