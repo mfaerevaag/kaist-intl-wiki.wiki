@@ -14,6 +14,14 @@ It costs 30,000 Won for 1.5 GB / 1.5 hours of calling. If you don't use it, *you
 
 FreeT is pretty uncommon in Korea, which begs the question why this is the only option. Maybe because they make good money of international students who doesn't have a better option.
 
+### Olleh/KT
+
+You can get a prepaid sim card from any Olleh (KT) shop. Just bring your passport or ARC (ARC is recommended if you plan on using the phone number for online identification).
+
+There's a shop in the street of Hanbit Plaza, next to the bakery. The staff there is VERY clueless and rude, but should still get the job done. There's a bigger shop in Gungdong.
+
+This costs 8000 Won for setup, minimum of 5000 Won charging for phone calls and then any data flatrate you want, e.g. 13500 Won for 1 GB. 
+
 ### Other
 If you have a friend who speaks Korean, you can with their help get a postpaid subscription (TODO) which is a lot cheaper.
 
