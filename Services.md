@@ -24,3 +24,6 @@ For resume photos, like [this one](https://faerevaag.no/~markus/comp.jpg), there
 The simplest option is W4-1, where they can fix simple stuff ([see above](Services#dry-cleaners)).
 
 The other alternative, which seems to handle more difficult stuff, is in [Home Plus](https://goo.gl/maps/6Xpig91R6BU2). To find it, you take the escalator to the second floor, turn right, continue passed the convenient store registers and into a small hallway. You will find it in a room on the right side with little to no advertisement. It cost about 30,000 Won to fix some holes in a winter jacket. Had to come back the next day.
+
+# Cobbler (repair shoes)
+There is a small container, [here](https://www.google.co.kr/maps/place/36%C2%B021'47.6%22N+127%C2%B021'22.8%22E/@36.363218,127.3557918,19z/data=!3m1!4b1!4m6!3m5!1s0x0:0x0!7e2!8m2!3d36.3632185!4d127.3563386), which does simple repairs.

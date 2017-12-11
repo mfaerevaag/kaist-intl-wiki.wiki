@@ -37,6 +37,7 @@ challenges of moving to a completely foreign country.
     - [Locksmith](Services#locksmith)
     - [Photographer](Services#photographer)
     - [Tailor](Services#tailor)
+    - [Cobbler (repair shoes)](Services#cobbler)
  9. [Transportation](Transportation)
     - [Apps and other websites](Transportation#apps-and-other-websites)
     - [In Daejeon](Transportation#in-daejeon)
