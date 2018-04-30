@@ -1,4 +1,7 @@
-The [ISSS website](https://io.kaist.ac.kr/menu/io.do?mguid=8ACD2D0A-21E5-E511-940C-2C44FD7DF8B9) has some information on this topic, but here is some more practical info.
+The [ISSS website](https://io.kaist.ac.kr/menu/io.do?mguid=8ACD2D0A-21E5-E511-940C-2C44FD7DF8B9) has some information on this topic of the NHI+SHIA combination. But here is some more practical info.
+
+### Eligibility
+This [government site](https://www.hikorea.go.kr/pt/InfoDetailR_en.pt?catSeq=1102&categoryId=25&parentId=687&showMenuId=684) states that D-2 visa holders can apply immediately if they prove a period of stay greater that 90 days. Degree-seaking students can also cover the remaining 30% with the KAIST SHIA insurance to achive 100% coverage on campus.
 
 ### Do I need to signup for Korean National Health Insurance (NHI)?
 
