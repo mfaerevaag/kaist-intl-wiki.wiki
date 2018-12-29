@@ -37,9 +37,13 @@ TODO:
     - rent bike
 
 # In Korea
-The easiest and cheapest option is usually the intercity bus. The train (KTX or SRT) is also very comfortable and fast, but sadly it takes around 1 hour to get to Daejeon Station, so it ends up not being much faster. There is also Mugungwha trains which are cheaper and slower, but still very comfortable.
+The easiest and cheapest option is usually the busses. Korea has two bus networks with often two different bus terminals located close to eachother; the Intercity bus network and the express bus network. The easiest thing is to look up your travel itinerary on Naver maps which will tell which bus to take from where. It does not however tell the bus schedules. For this, visit these web pages:
+Intercity: txbus.t-money.co.kr
+Express: kobus.co.kr
+Both have English options.
 
-Check the bus mobile apps (시외버스 모바일 and 고속버스 모바일) to find intercity connections. (Requires some minimum Korean.**
+The train (KTX or SRT) is also very comfortable and fast, but sadly it takes around 1 hour to get to Daejeon Station, so it ends up not being much faster. There is also Mugungwha trains which are cheaper and slower, but still very comfortable.For KTX and Mugungwha train schedules and prices see http://www.letskorail.com/ebizbf/EbizBfTicketSearch.do.
+For SRT check https://etk.srail.co.kr/main.do?pageId=EN0100000000
 
 When traveling around the country from Daejeon, there are a few central stations which you will probably use. To avoid redundancy below, here are the most common, and how to get there:
  - [Government Complex (aka. Daejeonchengsa) bus terminal](https://goo.gl/maps/B8yaWuJzn9F2): Is a short taxi ride (ca. 10 min), alternatively bus or metro.
