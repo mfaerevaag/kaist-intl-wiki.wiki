@@ -38,8 +38,8 @@ TODO:
 
 # In Korea
 The easiest and cheapest option is usually the busses. Korea has two bus networks with often two different bus terminals located close to eachother; the Intercity bus network and the express bus network. The easiest thing is to look up your travel itinerary on Naver maps which will tell which bus to take from where. It does not however tell the bus schedules. For this, visit these web pages:
-Intercity: txbus.t-money.co.kr
-Express: kobus.co.kr
+* Intercity: txbus.t-money.co.kr
+* Express: kobus.co.kr
 Both have English options.
 
 The train (KTX or SRT) is also very comfortable and fast, but sadly it takes around 1 hour to get to Daejeon Station, so it ends up not being much faster. There is also Mugungwha trains which are cheaper and slower, but still very comfortable.For KTX and Mugungwha train schedules and prices see http://www.letskorail.com/ebizbf/EbizBfTicketSearch.do.
